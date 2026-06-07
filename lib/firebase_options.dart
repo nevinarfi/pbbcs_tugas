@@ -75,3 +75,7 @@ class DefaultFirebaseOptions {
     storageBucket: 'latihan1-69bad.firebasestorage.app',
   );
 }
+
+
+
+
